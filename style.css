@@ -52,6 +52,6 @@ td{border-bottom:1px solid var(--rule)}
 footer{background:var(--mint);padding:2.25rem 0;font-size:.98rem}
 footer p{margin:.3rem 0;max-width:44rem}
 footer nav a{display:inline-block;margin-right:1.5rem;line-height:2.75rem}
-@media(max-width:34rem){.top .name{flex-basis:100%}}
+@media(max-width:34rem){.top .name{flex-basis:100%}table{min-width:0;font-size:.93rem}th,td{padding-right:.6rem}}
 @media(max-width:52rem){.hero .wrap,.group{grid-template-columns:minmax(0,1fr)}.group{gap:1rem}.fields select{width:100%}.fields label:last-child{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
