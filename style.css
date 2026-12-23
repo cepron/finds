@@ -45,6 +45,7 @@ th{font-family:var(--d);text-align:left;color:var(--pine);border-bottom:2px soli
 th,td{padding:.7rem .9rem .7rem 0;vertical-align:top}
 td{border-bottom:1px solid var(--rule)}
 .callout,.disclosure{background:var(--mint);padding:1rem 1.25rem;border-radius:.4rem}
+figure{margin:1.75rem 0}figure img{display:block;width:100%;height:auto;border-radius:.4rem}figcaption{margin-top:.5rem;color:var(--soft);font-size:.9rem;line-height:1.45}
 .sources{margin-top:3rem;border-top:2px solid var(--pine);padding-top:.25rem}
 .sources a{overflow-wrap:anywhere}
 .next{margin-top:2.5rem}
