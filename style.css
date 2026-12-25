@@ -120,3 +120,27 @@ table{min-width:0;font-size:.98rem}th,td{padding:.65rem .6rem}
 .credit{text-align:left}.btn{font-size:1.15rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+/* calm product page: soft tint, framed photo, roomier text */
+.calm .cover{background:#fff3d1;min-height:0;width:100%;padding:3.5rem max(1.25rem,calc((100% - 76rem)/2));gap:4rem;align-items:center}
+.calm .cover .words{padding:0}
+.calm .cover h1{font-size:clamp(2.3rem,3.9vw,3.4rem);line-height:1.1;letter-spacing:-.015em}
+.calm .lead{line-height:1.55;margin-bottom:1.75rem}
+.calm .shot{min-height:0;aspect-ratio:4/3;border-radius:1.25rem;overflow:hidden}
+.calm .article{width:min(40rem,100% - 2.5rem);line-height:1.75;margin:1.25rem auto 4.5rem}
+.calm .article h2{font-size:1.65rem;line-height:1.2;letter-spacing:-.01em;margin:3.5rem 0 .8rem}
+.calm .article p{margin:0 0 1rem}
+.calm .article .credit{margin-bottom:0;text-align:left}
+.calm .scale{background:#eef4ff;padding:3.5rem 0}
+.calm .scale .wrap{width:min(40rem,100% - 2.5rem)}
+.calm .scale figcaption{margin-top:1.5rem;line-height:1.65}
+.calm .checks{list-style:none;padding:0;margin:1.25rem 0 0}
+.calm .checks li{margin:0;padding:1.25rem 0;border-top:1px solid var(--rule)}
+.calm .checks li:last-child{padding-bottom:0}
+.calm .checks strong{display:block;font:700 1.25rem/1.35 var(--d);margin-bottom:.25rem}
+.calm .again{margin:3.5rem 0}
+.calm .sources{border-top:1px solid var(--rule);font-size:1rem}
+.calm .sources h2{font-size:1.3rem;margin-top:2rem}
+.next.soft{background:#ffe9ee}
+.next .wrap{display:block}
+.calm .ruler rect[fill]{fill:#eef4ff}
+@media(max-width:56rem){.calm .cover{padding:1.25rem 1.25rem 2.5rem;gap:1.75rem}.calm .article{margin-bottom:3.5rem}}
